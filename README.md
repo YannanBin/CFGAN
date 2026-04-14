@@ -37,8 +37,8 @@ pip install -r requirements.txt
 ```
 
 ### Run code
-
-Train our model: Use `train.py`. Download the weights of analyzer from the [Google Drive link](https://drive.google.com/drive/folders/1eZBOEUoiHwWZvu7rORdwojzGAnpcS_iV?dmr=1&ec=wgc-drive-hero-gotoand) weights folder.  place them in the `weights` directory.
+Use train.py. First, download the pre-trained analyzer weights from the [Google Drive link](https://drive.google.com/drive/folders/1eZBOEUoiHwWZvu7rORdwojzGAnpcS_iV?dmr=1&ec=wgc-drive-hero-gotoand) and place them in the weights/ directory.
+Also, make sure to add your data files into the data/ folder (from the same Google Drive link) before training.
 
 Generate antimicrobial peptides: To generate samples using our pre-trained weights, download the weights from the [Google Drive link](https://drive.google.com/drive/folders/1eZBOEUoiHwWZvu7rORdwojzGAnpcS_iV?dmr=1&ec=wgc-drive-hero-gotoand)  models folder and run the following command in the terminal:
 
